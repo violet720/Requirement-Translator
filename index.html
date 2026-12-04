@@ -27,6 +27,12 @@ Session：30 天"></textarea><div style="margin-top:14px;"><button class="transl
 </div></section></main>
 <footer><div class="container">Requirement Translator · Prototype for cross-role requirement communication</div></footer>
 <script>
+  const requirement = {
+  id: "REQ-001",
+  description: "客戶希望供應商交期異動時通知工程部門",
+  type: "Functional",
+  status: "Requested"
+};
 function loadExample(){document.getElementById('requirementInput').value='我希望會員登入可以快一點，而且最好不要每次都輸入密碼。'}
 function translateRequirement(){const input=document.getElementById('requirementInput').value.trim();if(!input){alert('Please enter a client requirement first.');return;}const lowerInput=input.toLowerCase();const functional=[],nonFunctional=[],ambiguities=[],questions=[],engineeringNotes=[],acceptanceCriteria=[];let summary='此需求涉及使用者需求與系統功能之間的轉換。';let pmView='PM 應先確認使用者真正希望解決的問題，再與工程端確認可行性與限制。';let userStory='As a user, I want the system to better support my needs, so that I can complete my task more efficiently.';
 if(lowerInput.includes('登入')||lowerInput.includes('login')||lowerInput.includes('密碼')||lowerInput.includes('password')){summary='此需求主要涉及登入流程、使用便利性與身份驗證安全性的平衡。';functional.push('系統應提供符合需求的登入或身份驗證方式。');nonFunctional.push('登入流程應兼顧使用便利性與資訊安全。');engineeringNotes.push('需確認 authentication method、session management、session expiry 與 re-authentication rules。');userStory='As a returning user, I want a simpler login process, so that I can access the service more efficiently.';}
