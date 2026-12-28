@@ -44,7 +44,7 @@ Requirement Translator 是一項以需求工程（Requirements Engineering）為
 - [需求與認知演進](docs/Requirement-Evolution.md)
 - [Project Engineer Learning｜PJE 學習專案](https://github.com/violet720/Project-Engineer-learning)
 
-網頁已新增案例選擇及 Feasibility 跨部門檢查頁籤；使用規則式提示、人工狀態與佐證欄位，不自動核准、不連接 ERP，也不保存輸入紀錄。
+網頁操作介面與分析輸出採繁體中文，保留 PM、PJE、NPI、BOM 等專業縮寫。已新增案例選擇及 「跨部門可行性」檢查頁籤；使用規則式提示、人工狀態與佐證欄位，不自動核准、不連接 ERP，也不保存輸入紀錄。
 
 ## 02. Problem Statement｜問題定義
 

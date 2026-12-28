@@ -15,6 +15,6 @@
 
 若 12/31 開始稽核，至 1/31 只有 31 天；4–6 週約 28–42 天，尚未計入後續生產與運輸。這是風險提示，不代表一定延誤，須確認實際排程、可否並行及核准方案。
 
-在 [Demo](https://violet720.github.io/Requirement-Translator/) 選擇 NPI 案例，載入後分析，切換 Feasibility。逐項填寫狀態與佐證。即使所有欄位已填，也只是人工填報完成，仍須權責人員核驗。
+在 [Demo](https://violet720.github.io/Requirement-Translator/) 在案例庫選擇 NPI 案例，按「載入選定案例」，再按「分析需求」，切換「跨部門可行性」頁籤。逐項填寫狀態與佐證。即使所有欄位已填，也只是人工填報完成，仍須權責人員核驗。
 
 [原始研究計畫](../research/README.md) · [PJE 學習與 Excel 實作](https://github.com/violet720/Project-Engineer-learning)
