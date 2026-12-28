@@ -8,16 +8,24 @@
 
 ## 1. 研究背景與目的
 
-![研究背景與目的](proposal-page-1.png)
+![研究背景與目的](https://raw.githubusercontent.com/violet720/Requirement-Translator/main/research/proposal-page-1.png)
+
+[直接開啟原圖](https://github.com/violet720/Requirement-Translator/blob/main/research/proposal-page-1.png)
 
 ## 2. 文獻探討與實作延伸
 
-![文獻探討與實作延伸](proposal-page-2.png)
+![文獻探討與實作延伸](https://raw.githubusercontent.com/violet720/Requirement-Translator/main/research/proposal-page-2.png)
+
+[直接開啟原圖](https://github.com/violet720/Requirement-Translator/blob/main/research/proposal-page-2.png)
 
 ## 3. 研究方法、預期成果與參考文獻
 
-![研究方法、預期成果與參考文獻](proposal-page-3.png)
+![研究方法、預期成果與參考文獻](https://raw.githubusercontent.com/violet720/Requirement-Translator/main/research/proposal-page-3.png)
+
+[直接開啟原圖](https://github.com/violet720/Requirement-Translator/blob/main/research/proposal-page-3.png)
 
 ## 4. 參考文獻（續）
 
-![參考文獻（續）](proposal-page-4.png)
+![參考文獻（續）](https://raw.githubusercontent.com/violet720/Requirement-Translator/main/research/proposal-page-4.png)
+
+[直接開啟原圖](https://github.com/violet720/Requirement-Translator/blob/main/research/proposal-page-4.png)
