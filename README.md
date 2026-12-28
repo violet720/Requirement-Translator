@@ -36,6 +36,16 @@ Requirement Translator 是一項以需求工程（Requirements Engineering）為
 
 本系統定位為需求分析輔助工具，而非取代客戶、PM 或工程師進行專業判斷。
 
+### 產業學習延伸｜Manufacturing & NPI
+
+在準備 PJE 面試及聆聽 Leader 的工作介紹後，我重新理解需求轉譯不只涉及客戶與 RD 的語言差異，也涉及物料、供應商、採購、交期與組織權責。保留原始研究方向，將這些新知識融入既有需求分析流程。
+
+- [製造業 NPI 整合案例](case-studies/NPI-Manufacturing.md)
+- [需求與認知演進](docs/Requirement-Evolution.md)
+- [Project Engineer Learning｜PJE 學習專案](https://github.com/violet720/Project-Engineer-learning)
+
+網頁已新增案例選擇及 Feasibility 跨部門檢查頁籤；使用規則式提示、人工狀態與佐證欄位，不自動核准、不連接 ERP，也不保存輸入紀錄。
+
 ## 02. Problem Statement｜問題定義
 
 資訊系統開發不僅涉及程式設計，也需要整合不同利害關係人的需求與期待。
@@ -94,7 +104,7 @@ Requirement Translator 是一項以需求工程（Requirements Engineering）為
 
 **預期價值：** 降低重要條件未經討論而被遺漏的風險。
 
-**目前狀態：** 規劃擴充中。
+**目前狀態：** 初步可行性檢查清單已實作，完整業務規則探索仍待擴充。
 
 ### S-03｜需求完整性檢查與人工確認
 
@@ -112,7 +122,7 @@ Requirement Translator 是一項以需求工程（Requirements Engineering）為
 
 **預期價值：** 提高需求資訊的可追溯性，降低過早進入開發的風險。
 
-**目前狀態：** 規劃中。
+**目前狀態：** 人工填報狀態與佐證原型已實作，正式確認與持久化仍待規劃。
 
 ## 04. Project Objectives｜專案目標
 
@@ -142,6 +152,9 @@ Requirement Translator 是一項以需求工程（Requirements Engineering）為
 | PM 專案經理 | 整理需求與協調溝通 | 範圍、進度與風險 |
 | SA 系統分析師 | 分析與規格化需求 | 完整性、一致性與可追溯性 |
 | Engineer 工程師 | 評估及實作系統 | 技術可行性、限制與驗收標準 |
+| PJE／物控 | 備料與料況協調 | BOM、庫存、缺料、需求日期 |
+| 採購／Vendor | 下單及供應 | PO、排產、成本、承諾交期 |
+| 品質／驗證單位 | 資格及驗證 | 稽核、合規、放行與驗收 |
 
 各角色可能對同一項需求具有不同關注面向，因此需求確認應包含必要的跨角色溝通。
 
@@ -158,10 +171,10 @@ Requirement Translator 是一項以需求工程（Requirements Engineering）為
 | FR-03 | 產生需求澄清問題 | 初步實作 |
 | FR-04 | 呈現 PM 與工程師的需求視角 | 初步實作 |
 | FR-05 | 整理 User Story 與 Acceptance Criteria | 初步實作 |
-| FR-06 | 探索潛在限制與業務規則 | 規劃擴充 |
+| FR-06 | 探索潛在限制與業務規則 | 初步檢查清單 |
 | FR-07 | 提供需求風險辨識與排序建議 | 規劃中 |
 | FR-08 | 檢查需求完整性及未解決事項 | 規劃中 |
-| FR-09 | 提供人工確認與狀態紀錄 | 規劃中 |
+| FR-09 | 提供人工確認與狀態紀錄 | 頁面暫存原型；無正式簽核或持久化 |
 
 註：初步實作代表目前雛型已有相關功能邏輯，並不表示功能已通過完整驗證。
 
@@ -235,7 +248,7 @@ Requirement Translator 是一項以需求工程（Requirements Engineering）為
 
 ## 09. Testing & Validation｜測試與驗證
 
-目前尚未建立完整的系統性測試結果。
+已新增 Node.js 規則單元測試及 GitHub Actions；完整瀏覽器、使用者與企業實證測試仍未完成。
 
 後續預計從以下面向進行驗證：
 
