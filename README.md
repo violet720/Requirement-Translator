@@ -12,6 +12,20 @@
 
 ---
 
+## 00. Research Origin｜研究起源
+
+本專案的研究背景與我申請資訊管理研究所時撰寫的研究計畫相互連結：
+
+**《GenAI 輔助下高科技製造業專案經理之跨專業知識轉譯研究：以客戶需求與工程規格轉換為例》**
+
+研究關注高科技製造業中，PM 如何在客戶商業需求與工程技術規格之間進行雙向知識轉譯，以及 GenAI 介入跨專業溝通的可能性與限制。
+
+研究計畫以 Boundary Spanning（邊界跨越）、Knowledge Brokering（知識仲介）與人機協作等觀點為基礎，並將 Requirement Translator 作為研究問題的實作延伸，探索模糊需求辨識、需求釐清及需求精煉。
+
+**[閱讀原始研究計畫書（共四頁）](research/README.md)**
+
+原始計畫採質性研究及半結構式深度訪談設計，目前尚未進行正式訪談或實證驗證。現有系統為規則式原型，尚未整合 GenAI，不代表研究假設已獲驗證。
+
 ## 01. Project Overview｜專案概述
 
 Requirement Translator 是一項以需求工程（Requirements Engineering）為核心的系統雛型，旨在協助專案經理（Project Manager, PM）、系統分析師（System Analyst, SA）及工程師釐清需求描述中的模糊資訊，降低不同角色之間的理解落差。
